@@ -1,0 +1,5 @@
+id,krishikendra_id,name,company,category,unit,selling_price,udhari_selling_price,purchase_price,supplier_id,current_stock,created_at,category_id,hsn_code,batch_number,expiry_date,gst
+90,26,tttrrr,mahindra,,70kg,100,110,90,60,0,"2025-07-26 17:18:03",1,hjhhg67,899877,,90
+91,26,vaibhav,sneha,,200gm,0,0,90,61,0,"2025-07-26 17:30:41",1,,,,0
+92,26,testing,JSM,,80kg,900,1000,800,63,0,"2025-07-26 17:48:20",2,hyyhu7678,yui8776,,9
+93,26,testing3,jsm,,80,90,100,80,63,0,"2025-07-26 18:03:58",1,sdJdshjb,dkjdqnj,,0

@@ -1,0 +1,6 @@
+customer_id,krishikendra_id,customer_name,customer_mobile,customer_adhar_no,customer_address,status,create_at,flag
+128,26,"vaibhav shalik danao",9870708090,988998,"bazar ward",1,"2025-07-29 20:41:30",1
+129,26,"vaibhav shalik danao",9503757370,666787876,"bazar ward",1,"2025-07-29 20:41:31",1
+130,27,ramesh,8484848708,53652,"bazar ward",1,"2025-07-29 21:52:36",0
+131,27,"vaibhav shalik danao",8484870845,34353627265,,1,"2025-07-29 21:55:38",0
+132,27,vaibhav,9405860916,0,,1,"2025-07-29 21:57:17",0
